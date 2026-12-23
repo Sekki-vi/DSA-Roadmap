@@ -7,7 +7,7 @@ class Solution:
                 if num + num2 == target and i != i2:
                     return [i, i2]
 
-# Optimized Approach
+# Optimal Approach
 # Time Complexity: O(n)
     def twoSumOpt(self, nums: list[int], target: int) -> list[int]:
         seen = {}
