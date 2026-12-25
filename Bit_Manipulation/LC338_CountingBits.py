@@ -16,7 +16,18 @@ class solution:
             start += 1
         return result
 
+# Optimal Approach: Dynamic Programming
+# Time Complexity: O(n)
+    def countBits2(self, n: int) -> list[int]:
+        reset, result = 1, [0] * (n + 1)
+        for i in range(1, n + 1):
+            if reset * 2 == i:
+                reset = i
+            result[i] = result[i - reset] + 1
+        return result
+
 result = solution()
-input = 2
+input = 32
 print(result.countBits(input))
+print(result.countBits2(input))
         
